@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DomGlass · barra, dock e explorador de vidro para Windows</title>
+<meta name="description" content="Barra superior, dock e explorador de arquivos com efeito de vidro para Windows 11.">
+<meta property="og:title" content="DomGlass">
+<meta property="og:description" content="Barra, dock e explorador de vidro para Windows 11.">
+<meta property="og:image" content="https://eduardoalezandro.github.io/DomGlass-releases/img/inicio.webp">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#0e1022;color:#eef0fa;font:17px/1.6 "Segoe UI Variable Text","Segoe UI",system-ui,sans-serif;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradient(60% 50% at 8% 0%,#1482be55,transparent),radial-gradient(55% 45% at 95% 8%,#dc508c4d,transparent),radial-gradient(70% 50% at 50% 100%,#543cbe55,transparent)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+header{text-align:center;padding:88px 0 44px}
+h1{font-size:clamp(44px,8vw,76px);line-height:1.05;letter-spacing:-.03em;font-weight:700}
+header p{font-size:clamp(18px,2.4vw,22px);color:#c3c7e0;max-width:620px;margin:18px auto 34px}
+.btn{display:inline-block;background:#4a9eff;color:#fff;text-decoration:none;font-weight:600;font-size:18px;padding:15px 34px;border-radius:999px;box-shadow:0 10px 34px #4a9eff66;transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 14px 42px #4a9eff99}
+.btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
+small{display:block;margin-top:14px;color:#9498b8;font-size:14px}
+img{display:block;max-width:100%;height:auto}
+.shot{border-radius:18px;border:1px solid #ffffff1f;box-shadow:0 40px 90px #0009}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px;margin:72px 0}
+.card{background:#ffffff0d;border:1px solid #ffffff1a;border-radius:20px;padding:28px;backdrop-filter:blur(20px)}
+.card h2{font-size:21px;margin-bottom:8px}
+.card p{color:#b9bdd8;font-size:16px}
+.card img{margin-top:22px;border-radius:14px}
+.wide{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:36px;align-items:center;margin:72px 0}
+h3{font-size:30px;letter-spacing:-.02em;line-height:1.2;margin-bottom:14px}
+ul{list-style:none;color:#c3c7e0}
+li{padding:7px 0 7px 26px;position:relative}
+li::before{content:"";position:absolute;left:4px;top:17px;width:8px;height:8px;border-radius:50%;background:#4a9eff}
+ol{padding-left:22px;color:#c3c7e0}
+ol li{padding:5px 0}ol li::before{display:none}
+.final{text-align:center;padding:40px 0 30px}
+footer{border-top:1px solid #ffffff14;margin-top:56px;padding:28px 0 44px;color:#8b8fae;font-size:14px;text-align:center}
+footer a{color:#aeb3d6}
+@media (prefers-reduced-motion:reduce){.btn{transition:none}}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <header>
+    <h1>DomGlass</h1>
+    <p>Barra superior, dock e um explorador de arquivos de vidro para deixar o Windows do seu jeito.</p>
+    <a class="btn" href="https://github.com/EduardoAlezandro/DomGlass-releases/releases/latest/download/DomGlass-Setup.exe">Baixar para Windows</a>
+    <small>Windows 11 · cerca de 4 MB · avisa quando sair versão nova</small>
+  </header>
+
+  <img class="shot" src="img/inicio.webp" width="1920" height="1046" alt="Área de trabalho com a barra do DomGlass no topo, o explorador aberto numa pasta de fotos e o dock embaixo">
+
+  <section class="cards">
+    <div class="card">
+      <h2>Barra superior</h2>
+      <p>Relógio, avisos, som, rede, uso do computador, histórico de cópias e o app que está aberto.</p>
+      <img src="img/barra.webp" width="1050" height="68" alt="Ícones de uso do computador, idioma, som, avisos, data e hora">
+    </div>
+    <div class="card">
+      <h2>Dock</h2>
+      <p>Seus apps fixados e abertos, com miniaturas das janelas. Dá para arrastar arquivos até elas.</p>
+      <img src="img/dock.webp" width="726" height="168" alt="Dock com os ícones dos apps abertos">
+    </div>
+  </section>
+
+  <section class="wide">
+    <div>
+      <h3>Um explorador de arquivos que dá gosto de usar</h3>
+      <ul>
+        <li>Abas, duas pastas lado a lado e pré-visualização</li>
+        <li>Lixeira e Meu Computador dentro dele</li>
+        <li>Busca nas subpastas, renomear vários de uma vez</li>
+        <li>Desfazer com Ctrl+Z, como deve ser</li>
+      </ul>
+    </div>
+    <img class="shot" src="img/explorer.webp" width="979" height="620" alt="Explorador do DomGlass mostrando pastas, fotos e documentos em grade">
+  </section>
+
+  <section class="wide" style="align-items:start">
+    <div>
+      <h3>Como instalar</h3>
+      <ol>
+        <li>Baixe o <b>DomGlass-Setup.exe</b> e abra.</li>
+        <li>Se o Windows mostrar "O Windows protegeu o computador", clique em <b>Mais informações</b> e em <b>Executar assim mesmo</b>. O aviso aparece porque o app é novo e ainda não tem certificado.</li>
+        <li>Pronto. Para tirar, use Configurações &gt; Aplicativos.</li>
+      </ol>
+    </div>
+    <div>
+      <h3>Atualizar é um clique</h3>
+      <ul>
+        <li>Quando sair versão nova, aparece o botão <b>Atualizar</b> na barra</li>
+        <li>Ou procure na hora em Ajustes &gt; Sobre &gt; Buscar atualizações</li>
+        <li>Suas configurações continuam como estavam</li>
+      </ul>
+    </div>
+  </section>
+
+  <div class="final">
+    <a class="btn" href="https://github.com/EduardoAlezandro/DomGlass-releases/releases/latest/download/DomGlass-Setup.exe">Baixar o DomGlass</a>
+  </div>
+
+  <footer>© 2026 Eduardo Alezandro. Todos os direitos reservados. ·
+    <a href="https://github.com/EduardoAlezandro/DomGlass-releases/blob/main/LICENCAS-DE-TERCEIROS.md">Licenças de terceiros</a></footer>
+</main>
+</body>
+</html>
