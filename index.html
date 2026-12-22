@@ -16,6 +16,8 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;background:radial-grad
 header{text-align:center;padding:88px 0 44px}
 h1{font-size:clamp(44px,8vw,76px);line-height:1.05;letter-spacing:-.03em;font-weight:700}
 header p{font-size:clamp(18px,2.4vw,22px);color:#c3c7e0;max-width:620px;margin:18px auto 34px}
+.tag{display:inline-block;margin-bottom:18px;padding:5px 14px;border-radius:999px;border:1px solid #f5b54a80;background:#f5b54a1f;color:#ffd58a;font-size:13px;font-weight:700;letter-spacing:.14em}
+.alfa{max-width:620px;margin:26px auto 0;padding:14px 20px;border-radius:14px;border:1px solid #f5b54a55;background:#f5b54a14;color:#ffe2ad;font-size:15px}
 .btn{display:inline-block;background:#4a9eff;color:#fff;text-decoration:none;font-weight:600;font-size:18px;padding:15px 34px;border-radius:999px;box-shadow:0 10px 34px #4a9eff66;transition:transform .15s,box-shadow .15s}
 .btn:hover{transform:translateY(-2px);box-shadow:0 14px 42px #4a9eff99}
 .btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
@@ -43,10 +45,12 @@ footer a{color:#aeb3d6}
 <body>
 <main class="wrap">
   <header>
+    <span class="tag">VERSÃO ALFA</span>
     <h1>DomGlass</h1>
     <p>Barra superior, dock e um explorador de arquivos de vidro para deixar o Windows do seu jeito.</p>
     <a class="btn" href="https://github.com/EduardoAlezandro/DomGlass-releases/releases/latest/download/DomGlass-Setup.exe">Baixar para Windows</a>
     <small>Windows 11 · cerca de 4 MB · avisa quando sair versão nova</small>
+    <p class="alfa" style="font-size:15px;color:#ffe2ad;margin:26px auto 0">Este é um <b>alfa</b>: ainda está em construção e pode travar, ter falhas ou mudar bastante entre versões. Se algo der errado, me avise.</p>
   </header>
 
   <img class="shot" src="img/inicio.webp" width="1920" height="1046" alt="Área de trabalho com a barra do DomGlass no topo, o explorador aberto numa pasta de fotos e o dock embaixo">
